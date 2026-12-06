@@ -15,11 +15,13 @@ VHDL implementation of an SPI master controller and 7-segment display driver for
 ## Hardware Demonstration (Basys 3)
 
 ### Decimal Mode (`24.81 °C`)
-![Basys 3 Decimal Mode](./docs/Decimal.jpg)
+![Basys 3 Decimal Mode](docs/Decimal.jpg)
+
 *Formatted temperature output (`DD.dd °C`) with active decimal point on the units digit.*
 
 ### Hexadecimal Mode (`0x0C50`)
-![Basys 3 Hexadecimal Mode](./docs/Hexadecimal.jpg)
+![Basys 3 Hexadecimal Mode](docs/Hexadecimal.jpg)
+
 *Masked 16-bit raw SPI payload (`0x0C50`) matching the active onboard LEDs.*
 
 ## TMP121 Data Frame Format
